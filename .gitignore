@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store
+MUJOCO_LOG.TXT
+
+# data, checkpoints and logs
+/train_data/
+/ckpt/
+wandb/
+*.hdf5
+*.ckpt
