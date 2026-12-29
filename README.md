@@ -78,7 +78,7 @@ python imitate_episodes.py \
     --ckpt_dir ./ckpt \
     --run_name multi_task_run \
     --multi_task --use_goal_img --use_redundant_task_emb \
-    --kl_weight 10 --huber_weight 0.001 \
+    --kl_weight 10 --huber_weight 4 \
     --chunk_size 450 --hidden_dim 512 --dim_feedforward 3200 \
     --batch_size 16 --num_epochs 2000 --lr 1e-5 --seed 0
 ```
